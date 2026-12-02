@@ -1,18 +1,9 @@
 
 import React from 'react';
 import WorkoutCard from '../shared/WorkoutCard';
+import workoutData from '../../../public/fitlog.json';
 
-const getWorkout = async () => {
-  const res = await fetch('http://localhost:3000/fitlog.json');
-  const data = await res.json();
-  return data;
-};
-
-const Workout = async () => {
-  const workoutData = await getWorkout();
-
-  console.log(workoutData, "workoutdata");
-
+const Workout = () => {
   return (
     <section className='container mx-auto my-[70px]'>
 
@@ -27,4 +18,3 @@ const Workout = async () => {
 };
 
 export default Workout;
-
